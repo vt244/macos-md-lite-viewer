@@ -98,7 +98,7 @@ pre code {
     white-space: normal;
 }
 .table-wrap { overflow: auto; }
-table { border-collapse: collapse; width: max-content; min-width: 100%; }
+table { border-collapse: collapse; width: 100%; }
 th, td { padding: .45em .8em; border: 1px solid var(--rule); }
 th { background: var(--panel); }
 .left { text-align: left; }
